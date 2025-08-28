@@ -1,0 +1,4 @@
+3 - entrada: salario mínimo, salario usuário 
+	saída: quantos salários mínimos são 
+	variáveis:  salarioMinimo, salarioUsuario, comparacao
+	(Base para o Salário mínimo R$ 1.293,20).

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxograma_salario"/>
+        <attribute name="authors" value="nathaly.llcunha"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-28 04:25:28 "/>
+        <attribute name="created" value="bmF0aGFseS5sbGN1bmhhO1NBTjA2NzQzOTFXMTEtMTsyMDI1LTA4LTI4OyIwNDoxMTo1NiAiOzM2MTI="/>
+        <attribute name="edited" value="bmF0aGFseS5sbGN1bmhhO1NBTjA2NzQzOTFXMTEtMTsyMDI1LTA4LTI4OyIwNDoyNToyOCAiOzE7MzcyNA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="salarioMinimo, salarioUsuario, comparacao" type="Real" array="False" size=""/>
+            <assign variable="salarioMinimo" expression="1293.20"/>
+            <output expression="&quot;Digite o seu sal&#225;rio&quot;" newline="True"/>
+            <input variable="salarioUsuario"/>
+            <assign variable="comparacao" expression="salarioUsuario/salarioMinimo"/>
+            <output expression="&quot;Voc&#234; ganha &quot; &amp; comparacao &amp; &quot; sal&#225;rios m&#237;nimos&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
